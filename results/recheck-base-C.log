@@ -1,0 +1,22 @@
+15:14  up 6 days,  3:17, 6 users, load averages: 38.51 152.73 228.25
+C parse=8.736775875s open=9.443285667s warnings=0
+A1 ms median=959.4293124999999 p95=1356.57775 max=1753.646833 all=[734.833917, 766.3278329999999, 769.077667, 777.4630420000001, 778.633333, 786.142542, 817.682041, 818.70325, 829.482375, 940.5045, 978.354125, 1050.1422499999999, 1067.2123339999998, 1131.7577919999999, 1132.2999579999998, 1327.185666, 1328.616542, 1331.4005, 1356.57775, 1753.646833]
+S12345 ms median=0.1965625 p95=2.7765839999999997 max=155.836625 all=[0.185916, 0.187792, 0.190583, 0.190875, 0.192583, 0.193292, 0.19387500000000002, 0.19520900000000002, 0.19574999999999998, 0.1965, 0.196625, 0.19699999999999998, 0.201959, 0.210458, 0.22233299999999998, 0.226625, 0.27820900000000004, 0.29904200000000003, 2.7765839999999997, 155.836625]
+       31.19 real        16.69 user         5.90 sys
+          2010316800  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1681703  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   5  voluntary context switches
+               75344  involuntary context switches
+        113107137752  instructions retired
+         59682279085  cycles elapsed
+          3006172376  peak memory footprint

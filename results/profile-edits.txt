@@ -1,0 +1,17 @@
+Sort by top of stack, same collapsed (when >= 5):
+        _RNvMNtCsbYfM2sZygB3_15gridcraft_model5storeNtB2_9CellStore7get_mut  (in nghien-bench)        286
+        _RNvMNtCsbYfM2sZygB3_15gridcraft_model5storeNtB2_9CellStore22retained_bytes_against  (in nghien-bench)        187
+        _RNvMs1_NtCskrEYMFORChV_14gridcraft_calc6recalcNtB5_4Calc3run  (in nghien-bench)        141
+        _RNvXsy_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB5_8IntoItermINtB5_8BTreeMapmNtNtCsbYfM2sZygB3_15gridcraft_model4cell4CellEENtNtNtCsaHfKWZq67oM_4core3ops4drop4Drop4dropB1s_  (in nghien-bench)        128
+        _xzm_free_tc  (in libsystem_malloc.dylib)        58
+        _xzm_xzone_malloc_freelist_outlined  (in libsystem_malloc.dylib)        55
+        _RNvMNtCsbYfM2sZygB3_15gridcraft_model5storeNtB2_9CellStore3get  (in nghien-bench)        48
+        _RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreemNtNtCsbYfM2sZygB3_15gridcraft_model4cell4CellNtNtBe_5alloc6GlobalEB2d_  (in nghien-bench)        39
+        _xzm_malloc_tc  (in libsystem_malloc.dylib)        22
+        _RNvMNtCsbYfM2sZygB3_15gridcraft_model4cellNtB2_7Formula8expr_arc  (in nghien-bench)        13
+        _RNvMs_NtNtCskrEYMFORChV_14gridcraft_calc6recalc9pass_hostNtB4_8PassHost7compute  (in nghien-bench)        10
+        _RNvXs0_NtNtCskrEYMFORChV_14gridcraft_calc6recalc9pass_hostNtB5_8PassHostNtNtB9_4eval4Host10cell_value  (in nghien-bench)        8
+        _RINvMs6_NtCs9OTcWcuURo8_9hashbrown3rawINtB6_8RawTableTTjNtNtCs3kb5fiqsAma_14gridcraft_core4addr7CellRefEuEE14reserve_rehashNCINvNtB8_3map11make_hasherBQ_uINtNtCsaHfKWZq67oM_4core4hash18BuildHasherDefaultNtNtNtCskrEYMFORChV_14gridcraft_calc6recalc5graph8FxHasherEE0EB3l_  (in nghien-bench)        6
+        _RNvMs1_NtCskrEYMFORChV_14gridcraft_calc4evalNtB5_9Evaluator4eval  (in nghien-bench)        6
+        _malloc_zone_malloc  (in libsystem_malloc.dylib)        6
+        mach_absolute_time  (in libsystem_kernel.dylib)        6

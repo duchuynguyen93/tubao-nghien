@@ -1,0 +1,29 @@
+[package]
+name = "tubao-nghien-core"
+version = "0.1.0"
+edition.workspace = true
+rust-version = "1.100"
+license.workspace = true
+description = "The open workbook and everything the window asks of it. No GPUI."
+
+[lints]
+workspace = true
+
+[dependencies]
+gridcraft-core = { workspace = true }
+gridcraft-engine = { workspace = true }
+gridcraft-mcp = { workspace = true }
+gridcraft-model = { workspace = true }
+gridcraft-numfmt = { workspace = true }
+gridcraft-xlsx = { workspace = true }
+serde_json = { workspace = true }
+log = { workspace = true }
+unicode-segmentation = { workspace = true }
+tubao-nghien-mcp = { workspace = true }
+async-channel = { workspace = true }
+
+[dev-dependencies]
+# As in the app, where a dependency of the window turns it on.
+serde_json = { workspace = true, features = ["raw_value"] }
+zip = { workspace = true }
+tempfile = { workspace = true }

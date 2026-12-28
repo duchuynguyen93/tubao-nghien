@@ -1,0 +1,23 @@
+Wed Dec 23 14:25:08 2026 (109.85400390625, 172.01611328125, 245.0107421875)
+Sampling process 50912 for 5 seconds with 5 milliseconds of run time between samples
+Sampling completed, processing symbols...
+Sample analysis of process 50912 written to file .work/B.sample
+B parse=2.186521833s open=482.62517325s warnings=0
+      482.89 real       320.60 user         5.19 sys
+           593068032  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              131569  page reclaims
+                 282  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  15  voluntary context switches
+              868821  involuntary context switches
+       2472303668991  instructions retired
+        862378977014  cycles elapsed
+           512819968  peak memory footprint

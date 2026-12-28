@@ -1,0 +1,25 @@
+Wed Dec 23 14:24:36 2026 (125.89111328125, 181.15087890625, 250.73193359375)
+Sampling process 50787 for 5 seconds with 5 milliseconds of run time between samples
+Sampling completed, processing symbols...
+C parse=6.845973958s open=7.4993735s warnings=0
+Sample analysis of process 50787 written to file .work/C.sample
+A1 ms median=1056.3090829999999 p95=1608.473041 max=2086.405542 all=[939.730875, 967.937959, 970.161291, 976.9512500000001, 978.14625, 981.774625, 989.946125, 1008.004792, 1017.837541, 1040.5507499999999, 1072.0674159999999, 1091.6895829999999, 1121.229834, 1159.0238749999999, 1295.534792, 1303.542459, 1363.290417, 1378.051084, 1608.473041, 2086.405542]
+S12345 ms median=0.207313 p95=4.531542 max=261.51875 all=[0.194083, 0.196541, 0.196708, 0.1975, 0.198917, 0.199125, 0.199792, 0.203791, 0.204875, 0.205584, 0.209042, 0.21637499999999998, 0.236625, 0.249708, 0.25012500000000004, 0.436958, 0.645083, 3.3912080000000002, 4.531542, 261.51875]
+       31.63 real        16.90 user         7.01 sys
+          1787805696  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1995390  page reclaims
+                 341  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               71954  involuntary context switches
+        116167246103  instructions retired
+         63115493887  cycles elapsed
+          3005959456  peak memory footprint

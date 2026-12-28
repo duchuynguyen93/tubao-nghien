@@ -1,0 +1,13 @@
+Sort by top of stack, same collapsed (when >= 5):
+        _RNvXs0_NtNtCskrEYMFORChV_14gridcraft_calc6recalc9pass_hostNtB5_8PassHostNtNtB9_4eval4Host12range_values  (in nghien-bench)        457
+        _RINvMsd_NtNtNtCsknDr5v74dwp_5alloc11collections5btree8navigateINtNtB8_4node7NodeRefNtNtB11_6marker5ImmutmNtNtCsbYfM2sZygB3_15gridcraft_model4cell4CellNtB1l_14LeafOrInternalE30find_leaf_edges_spanning_rangemINtNtNtCsaHfKWZq67oM_4core3ops5range14RangeInclusivemEECskrEYMFORChV_14gridcraft_calc  (in nghien-bench)        138
+        _RINvXs0_NtNtNtCsaHfKWZq67oM_4core4iter8adapters3mapINtB6_3MapINtNtNtBc_3ops5range5RangejENCNvNtCsfSHSpZUxdF8_19gridcraft_functions6lookup6column0ENtNtNtBa_6traits8iterator8Iterator4folduNCINvNvB2k_8for_each4callNtNtCs3kb5fiqsAma_14gridcraft_core5value5ValueNCINvMsk_NtCsknDr5v74dwp_5alloc3vecINtB4g_3VecB3n_E14extend_trustedBN_E0E0EB1v_  (in nghien-bench)        47
+        _RNvMs4_NtCsknDr5v74dwp_5alloc3vecINtB5_3VecNtNtCs3kb5fiqsAma_14gridcraft_core5value5ValueE11extend_withCskrEYMFORChV_14gridcraft_calc  (in nghien-bench)        44
+        _RNvMsn_NtCsknDr5v74dwp_5alloc4syncINtB5_3ArcNtNtCs3kb5fiqsAma_14gridcraft_core5value5ArrayE9drop_slowBK_  (in nghien-bench)        23
+        _RNvNtCsfSHSpZUxdF8_19gridcraft_functions8criteria12lookup_equal  (in nghien-bench)        19
+        _RINvNtCsaHfKWZq67oM_4core3ptr9drop_glueINtNtCsknDr5v74dwp_5alloc3vec3VecNtNtCs3kb5fiqsAma_14gridcraft_core5value5ValueEECsfSHSpZUxdF8_19gridcraft_functions  (in nghien-bench)        15
+        _RINvMsd_NtNtNtCsknDr5v74dwp_5alloc11collections5btree8navigateINtNtB8_4node7NodeRefNtNtB11_6marker5ImmutmINtNtB8_3map8BTreeMapmNtNtCsbYfM2sZygB3_15gridcraft_model4cell4CellENtB1l_14LeafOrInternalE30find_leaf_edges_spanning_rangemINtNtNtCsaHfKWZq67oM_4core3ops5range14RangeInclusivemEECskrEYMFORChV_14gridcraft_calc  (in nghien-bench)        10
+        _RNvMNtNtCskrEYMFORChV_14gridcraft_calc4eval4callNtB4_9Evaluator4call  (in nghien-bench)        6
+        _RNvNtCsfSHSpZUxdF8_19gridcraft_functions6lookup10find_exact  (in nghien-bench)        5
+
+Binary Images:

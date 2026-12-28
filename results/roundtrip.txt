@@ -1,0 +1,6 @@
+e B3=42 lost [] changed ['[Content_Types].xml', 'docProps/app.xml', 'docProps/core.xml', 'xl/_rels/workbook.xml.rels', 'xl/styles.xml', 'xl/theme/theme1.xml', 'xl/workbook.xml', 'xl/worksheets/sheet1.xml']
+pane {'ySplit': '1', 'topLeftCell': 'A2', 'activePane': 'bottomLeft', 'state': 'frozen'}
+autoFilter {'ref': 'A1:B4'}
+cfRule {'type': 'cellIs', 'dxfId': '0', 'priority': '1', 'operator': 'greaterThan'}
+dataValidation {'type': 'whole', 'operator': 'greaterThan', 'allowBlank': '1', 'showInputMessage': '1', 'showErrorMessage': '1', 'sqref': 'B2:B4'}
+f B3=42 lost [] changed ['[Content_Types].xml', 'docProps/app.xml', 'docProps/core.xml', 'xl/_rels/workbook.xml.rels', 'xl/drawings/_rels/drawing1.xml.rels', 'xl/drawings/drawing1.xml', 'xl/pivotCache/pivotCacheDefinition1.xml', 'xl/pivotTables/pivotTable1.xml', 'xl/styles.xml', 'xl/theme/theme1.xml', 'xl/workbook.xml', 'xl/worksheets/sheet1.xml']

@@ -1,0 +1,15 @@
+Lookup differential, 10 cases x 40 steps = 400 steps of the main random comparison.
+Base commit: 5e13fc8, with the uncommitted changes of round 3 task 2 (xlsx row streaming, this test).
+Date: 2026-12-23
+
+Command:
+CARGO_INCREMENTAL=0 NGHIEN_LOOKUP_CASES=10 NGHIEN_LOOKUP_STEPS=40 nice -n 10 cargo test -j 4 -p gridcraft-calc --lib lookup_differential -- --nocapture
+
+Output:
+running 1 test
+lookup_differential: 10 cases x 40 steps
+test recalc::lookup_differential::incremental_vs_full_vs_scan ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 140 filtered out; finished in 6.65s
+
+The same run includes the spill cases, which now compare the incremental workbook with a full
+recalculation after every step: no difference.

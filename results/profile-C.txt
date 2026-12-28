@@ -1,0 +1,13 @@
+Sort by top of stack, same collapsed (when >= 5):
+        _RNvNtCsa2gHeZO9zwt_14gridcraft_xlsx10sheet_read10read_sheet  (in nghien-bench)        110
+        _RINvNtCsaHfKWZq67oM_4core3ptr9drop_glueNtNtCsiyoWjn4avv1_10craft_xlsx5sheet4CellECsa2gHeZO9zwt_14gridcraft_xlsx  (in nghien-bench)        108
+        _RNvMNtCsbYfM2sZygB3_15gridcraft_model5storeNtB2_9CellStore3set  (in nghien-bench)        56
+        _xzm_xzone_free_freelist  (in libsystem_malloc.dylib)        38
+        _xzm_free_tc  (in libsystem_malloc.dylib)        33
+        _xzm_malloc_tc  (in libsystem_malloc.dylib)        33
+        _RNvNtCsa2gHeZO9zwt_14gridcraft_xlsx13array_formula12apply_legacy  (in nghien-bench)        22
+        _RNvXNtNtCsknDr5v74dwp_5alloc3vec21spec_from_iter_nestedINtB4_3VecmEINtB2_18SpecFromIterNestedmINtNtNtNtCsaHfKWZq67oM_4core4iter8adapters3map3MapINtNtB1z_7flatten7FlatMapINtNtNtNtB6_11collections5btree3map6ValuesmINtNtB6_4sync3ArcNtNtCsbYfM2sZygB3_15gridcraft_model5store4BandEEIB2j_INtB2K_4ItermINtB2K_8BTreeMapmNtNtB3J_4cell4CellEEIB1v_IB4x_mB50_ENCNCNCNvMB3H_NtB3H_9CellStore4iter000ENCB5E_0ENCB5G_0ENCNvNtCsjSsX5BwrI0q_16gridcraft_engine2io17fit_imported_rows0EE9from_iterB6y_  (in nghien-bench)        21
+        _RNvMs4_NtCscRlelvnw0xm_9craft_xml4readNtB5_6Events5start  (in nghien-bench)        20
+        _RNvXsk_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB5_4ItermNtNtCsbYfM2sZygB3_15gridcraft_model4cell4CellENtNtNtNtCsaHfKWZq67oM_4core4iter6traits8iterator8Iterator4nextCsjSsX5BwrI0q_16gridcraft_engine  (in nghien-bench)        19
+        _RNvMNtCsbYfM2sZygB3_15gridcraft_model5storeNtB2_9CellStore3get  (in nghien-bench)        15
+        _RNvMs4_NtCscRlelvnw0xm_9craft_xml4readNtB5_6Events4next  (in nghien-bench)        14

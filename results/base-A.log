@@ -1,0 +1,23 @@
+Wed Dec 23 14:23:03 2026 (177.814453125, 205.53857421875, 266.56591796875)
+Sampling process 50150 for 5 seconds with 5 milliseconds of run time between samples
+A parse=730.996292ms open=5.4664435s warnings=0
+        5.51 real         4.01 user         0.11 sys
+           131022848  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               10763  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+               14618  involuntary context switches
+         55117027841  instructions retired
+         10842632856  cycles elapsed
+           105972192  peak memory footprint
+Sampling completed, processing symbols...
+Sample analysis of process 50150 written to file .work/A.sample

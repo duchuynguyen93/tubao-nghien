@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Tứ Bảo Nghiên
+Comment=Spreadsheet
+Comment[vi]=Bảng tính
+Exec=tubao-nghien %f
+Icon=tubao-nghien
+Terminal=false
+Categories=Office;Spreadsheet;
+MimeType=application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;application/vnd.ms-excel.sheet.macroEnabled.12;text/csv;
+StartupWMClass=tubao-nghien

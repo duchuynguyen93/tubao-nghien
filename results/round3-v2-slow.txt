@@ -1,0 +1,38 @@
+bench-v2 txt load=44.72 rc=0 open=3.778391083s  rss=106MiB
+bench-v3 txt load=41.70 rc=0 open=333.13675ms  rss=105MiB
+bench-v2 txtcol load=41.70 rc=0 open=3.872039292s  rss=103MiB
+bench-v3 txtcol load=41.24 rc=0 open=328.15725ms  rss=104MiB
+bench-v2 calc load=41.24 rc=0 open=15.369525542s  rss=108MiB
+bench-v3 calc load=44.36 rc=0 open=673.600333ms  rss=107MiB
+bench-v2 D load=44.36 rc=0 open=9.656397583s  rss=114MiB
+bench-v3 D load=67.62 rc=0 open=727.979125ms  rss=117MiB
+bench-v2 txt load=85.42 rc=0 open=9.2815105s  rss=106MiB
+bench-v3 txt load=132.12 rc=0 open=415.28775ms  rss=106MiB
+bench-v2 txtcol load=132.12 rc=0 open=5.162401333s  rss=104MiB
+bench-v3 txtcol load=155.90 rc=0 open=447.633958ms  rss=104MiB
+bench-v2 calc load=155.90 rc=0 open=12.112880542s  rss=111MiB
+bench-v3 calc load=181.15 rc=0 open=388.903334ms  rss=109MiB
+bench-v2 D load=181.15 rc=0 open=5.372203375s  rss=114MiB
+bench-v3 D load=180.18 rc=0 open=358.56075ms  rss=114MiB
+bench-v2 txt load=186.65 rc=0 open=3.859691625s  rss=105MiB
+bench-v3 txt load=186.65 rc=0 open=339.476083ms  rss=108MiB
+bench-v2 txtcol load=186.65 rc=0 open=3.9093515s  rss=104MiB
+bench-v3 txtcol load=181.71 rc=0 open=330.307916ms  rss=104MiB
+bench-v2 calc load=181.71 rc=0 open=11.41227225s  rss=111MiB
+bench-v3 calc load=168.71 rc=0 open=371.83975ms  rss=109MiB
+bench-v2 D load=168.71 rc=0 open=5.389844041s  rss=116MiB
+bench-v3 D load=162.89 rc=0 open=327.159292ms  rss=114MiB
+bench-v3 big load=162.89 rc=0 open=1.160725417s  rss=582MiB
+bench-v3 ifstxt load=162.89 rc=0 open=448.433958ms  rss=121MiB
+bench-v3 big load=162.89 rc=0 open=1.056897459s  rss=582MiB
+bench-v3 ifstxt load=162.89 rc=0 open=439.6365ms  rss=124MiB
+bench-v3 big load=159.05 rc=0 open=1.069622167s  rss=582MiB
+bench-v3 ifstxt load=159.05 rc=0 open=433.9495ms  rss=122MiB
+bench-v2 big load=159.05 rc=0 open=126.006118458s  rss=579MiB
+bench-v2 ifstxt load=170.66 rc=0 open=250.912040166s  rss=120MiB
+same txt
+same txtcol
+same calc
+same D
+same big
+same ifstxt

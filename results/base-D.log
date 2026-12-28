@@ -1,0 +1,23 @@
+Wed Dec 23 14:54:44 2026 (442.40869140625, 400.494140625, 332.21728515625)
+Sampling process 70393 for 5 seconds with 5 milliseconds of run time between samples
+Sampling completed, processing symbols...
+Sample analysis of process 70393 written to file .work/D.sample
+D parse=474.02425ms open=105.848652125s warnings=0
+      106.16 real        69.09 user         1.81 sys
+           120979456  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               17053  page reclaims
+                 278  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  57  voluntary context switches
+              331874  involuntary context switches
+        387135552307  instructions retired
+        185443391176  cycles elapsed
+            98091512  peak memory footprint

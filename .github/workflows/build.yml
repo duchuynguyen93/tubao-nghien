@@ -1,0 +1,154 @@
+# Windows and Linux only: the Mac package is built and checked on a Mac by hand.
+name: build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-latest, name: windows }
+          - { os: ubuntu-24.04, name: linux }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 120
+    env:
+      # The runners have little disk.
+      CARGO_INCREMENTAL: 0
+    steps:
+      # The vendored sources and test data are used byte for byte.
+      - name: Keep line endings
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Linux packages
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends $(cat scripts/linux/apt-build.txt) \
+            xvfb xauth openbox dbus-x11 imagemagick mesa-vulkan-drivers \
+            fonts-dejavu-core fonts-liberation fonts-crosextra-carlito
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          cache-on-failure: true
+      # The window tests run this program.
+      - run: cargo build --locked -p tubao-nghien-mcp
+      - run: cargo test --locked -p tubao-nghien-core -p tubao-nghien-mcp -p tubao-nghien-app
+      # The vendored engine carries changes of ours.
+      - run: cargo test --locked -p gridcraft-core -p gridcraft-numfmt -p gridcraft-formula -p gridcraft-xlsx -p gridcraft-engine
+      - run: cargo clippy --locked -p tubao-nghien-core -p tubao-nghien-mcp -p tubao-nghien-app --all-targets --no-deps -- -D warnings
+      - run: cargo build --release --locked -p tubao-nghien-app -p tubao-nghien-mcp
+
+      - name: Package (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          function Find-Iscc {
+            $found = (Get-Command iscc -ErrorAction SilentlyContinue).Source
+            if (-not $found) {
+              $found = Get-ChildItem "${env:ProgramFiles(x86)}\Inno Setup *\ISCC.exe", "$env:ProgramFiles\Inno Setup *\ISCC.exe" -ErrorAction SilentlyContinue |
+                Select-Object -First 1 -ExpandProperty FullName
+            }
+            return $found
+          }
+          $iscc = Find-Iscc
+          if (-not $iscc) {
+            choco install innosetup -y --no-progress
+            $iscc = Find-Iscc
+          }
+          if (-not $iscc) { throw "Inno Setup not found" }
+          # The app's version; the one in ./Cargo.toml is the vendored engine's.
+          if ((Get-Content crates/tubao-nghien-app/Cargo.toml -Raw) -notmatch '(?m)^version = "([^"]+)"') { throw "no version" }
+          & $iscc "/DAppVersion=$($Matches[1])" installer\nghien.iss
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Package (Linux)
+        if: runner.os == 'Linux'
+        run: bash scripts/package-linux.sh --skip-build
+
+      # From here on only the installed programs are run.
+      - name: Install (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $setup = (Resolve-Path dist\*-setup.exe).Path
+          $p = Start-Process -FilePath $setup -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART' -PassThru
+          $null = $p.Handle # keep the handle so ExitCode is not empty
+          if (-not $p.WaitForExit(180000)) { throw "setup did not finish in 180 s" }
+          if ($p.ExitCode -ne 0) { throw "setup exit code $($p.ExitCode)" }
+          $dir = Join-Path $env:LOCALAPPDATA 'Programs\TuBaoNghien'
+          Get-ChildItem -Recurse -Name $dir
+          "APP=$dir\tubao-nghien.exe" >> $env:GITHUB_ENV
+          "MCP=$dir\tubao-nghien-mcp.exe" >> $env:GITHUB_ENV
+      - name: Install (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get install -y --no-install-recommends ./dist/*.deb
+          dpkg -L tubao-nghien
+          echo "APP=/usr/bin/tubao-nghien" >> "$GITHUB_ENV"
+          echo "MCP=/usr/bin/tubao-nghien-mcp" >> "$GITHUB_ENV"
+      - name: The installed relay answers
+        shell: bash
+        env:
+          TUBAO_NGHIEN_HOME: ${{ runner.temp }}/mcp-home
+        run: |
+          # The app is not running, so the reply is a refusal; it shows the program starts.
+          request='{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"ci","version":"1"}}}'
+          reply=$(printf '%s\n' "$request" | "$MCP")
+          echo "$reply"
+          grep -F '"jsonrpc"' <<<"$reply"
+
+      - name: Write a sample workbook
+        shell: bash
+        run: |
+          mkdir -p shots
+          cargo run --locked -p tubao-nghien-app --example sample -- "$RUNNER_TEMP/thu-chi.xlsx"
+      - name: Run the app (Windows)
+        if: runner.os == 'Windows'
+        # Windows PowerShell 5.1: it has System.Drawing.
+        shell: powershell
+        env:
+          TUBAO_NGHIEN_HOME: ${{ runner.temp }}/nghien-home
+        run: ./scripts/ci/window-shot.ps1 -Exe $env:APP -File "$env:RUNNER_TEMP\thu-chi.xlsx" -OutDir shots
+      - name: Run the app (Linux)
+        if: runner.os == 'Linux'
+        env:
+          TUBAO_NGHIEN_HOME: ${{ runner.temp }}/nghien-home
+        run: |
+          xvfb-run -a -s "-screen 0 1280x900x24" \
+            bash scripts/ci/window-shot.sh "$APP" "$RUNNER_TEMP/thu-chi.xlsx" shots
+      - name: The grid was shown
+        shell: bash
+        run: |
+          cat shots/app.log
+          grep -F "đã hiện lưới: true" shots/app.log
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: window-${{ matrix.name }}
+          path: shots/
+          if-no-files-found: warn
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tubao-nghien-${{ matrix.name }}
+          path: |
+            dist/*-setup.exe
+            dist/*.deb
+          if-no-files-found: error
+          retention-days: 14

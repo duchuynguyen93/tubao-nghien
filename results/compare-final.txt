@@ -1,0 +1,6 @@
+A 40000 0
+B 200000 0
+BM 200000 0
+BX 200000 0
+D 40000 0
+oracle 300 stable, Excel unavailable

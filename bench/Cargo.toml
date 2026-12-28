@@ -1,0 +1,9 @@
+[package]
+name = "nghien-bench"
+version = "0.1.0"
+edition = "2024"
+[dependencies]
+gridcraft-engine = { path = "../vendor/gridcraft/crates/engine" }
+gridcraft-core.workspace = true
+gridcraft-calc.workspace = true
+serde_json.workspace = true

@@ -1,0 +1,86 @@
+bench-v2 num load=60.37 rc=0 open=362.955709ms  rss=106MiB
+bench-v5 num load=60.37 rc=0 open=320.689833ms  rss=69MiB
+bench-v2 numcol load=60.37 rc=0 open=329.169208ms  rss=106MiB
+bench-v5 numcol load=60.37 rc=0 open=294.245042ms  rss=67MiB
+bench-v2 unsettled load=60.37 rc=0 open=3.029314417s  rss=59MiB
+bench-v5 unsettled load=56.26 rc=0 open=1.4010535s  rss=28MiB
+bench-v2 C load=56.26 rc=0 open=3.72040725s A1 ms median=447.2405 p95=505.321417 max=649.5227500000001 S12345 ms median=0.15712500000000001 p95=1.647958 max=140.822917  rss=3285MiB
+bench-v5 C load=50.46 rc=0 open=2.971331334s A1 ms median=150.18041699999998 p95=160.170792 max=166.566125 S12345 ms median=0.13100050000000002 p95=0.287959 max=0.327583  rss=699MiB
+bench-v2 A load=47.78 rc=0 open=406.522292ms  rss=127MiB
+bench-v5 A load=47.78 rc=0 open=387.77725ms  rss=95MiB
+bench-v2 num load=47.78 rc=0 open=333.186208ms  rss=104MiB
+bench-v5 num load=47.78 rc=0 open=298.95425ms  rss=70MiB
+bench-v2 numcol load=47.78 rc=0 open=327.595583ms  rss=104MiB
+bench-v5 numcol load=45.08 rc=0 open=295.957958ms  rss=68MiB
+bench-v2 unsettled load=45.08 rc=0 open=3.017735292s  rss=59MiB
+bench-v5 unsettled load=45.08 rc=0 open=1.404853667s  rss=27MiB
+bench-v2 C load=45.08 rc=0 open=3.578669208s A1 ms median=460.9395415 p95=537.075291 max=605.4127500000001 S12345 ms median=0.172437 p95=1.424833 max=129.443208  rss=3126MiB
+bench-v5 C load=37.60 rc=0 open=2.994539709s A1 ms median=151.63958350000001 p95=156.876209 max=157.88425 S12345 ms median=0.149229 p95=0.193 max=0.24854199999999999  rss=699MiB
+bench-v2 A load=35.55 rc=0 open=452.029834ms  rss=126MiB
+bench-v5 A load=34.30 rc=0 open=396.276583ms  rss=93MiB
+bench-v2 num load=34.30 rc=0 open=335.106291ms  rss=105MiB
+bench-v5 num load=34.30 rc=0 open=295.37375ms  rss=71MiB
+bench-v2 numcol load=34.30 rc=0 open=325.294042ms  rss=103MiB
+bench-v5 numcol load=34.30 rc=0 open=290.514458ms  rss=67MiB
+bench-v2 unsettled load=34.30 rc=0 open=3.039829041s  rss=59MiB
+bench-v5 unsettled load=32.68 rc=0 open=1.403315542s  rss=28MiB
+bench-v2 C load=32.68 rc=0 open=3.721808916s A1 ms median=463.373875 p95=530.953333 max=565.474417 S12345 ms median=0.1685835 p95=1.4090420000000001 max=143.02683399999998  rss=2922MiB
+bench-v5 C load=33.05 rc=0 open=2.970452375s A1 ms median=143.929667 p95=145.652667 max=151.078958 S12345 ms median=0.127583 p95=0.163084 max=0.320167  rss=698MiB
+bench-v2 A load=31.52 rc=0 open=409.949875ms  rss=125MiB
+bench-v5 A load=31.52 rc=0 open=399.104542ms  rss=93MiB
+bench-v5 big load=31.52 rc=0 open=888.117791ms  rss=175MiB
+bench-v5 ifstxt load=31.52 rc=0 open=414.566083ms  rss=75MiB
+bench-v5 big load=31.52 rc=0 open=883.347083ms  rss=175MiB
+bench-v5 ifstxt load=31.52 rc=0 open=410.829542ms  rss=75MiB
+bench-v5 big load=29.72 rc=0 open=892.541042ms  rss=175MiB
+bench-v5 ifstxt load=29.72 rc=0 open=417.490583ms  rss=77MiB
+bench-v2 txt load=29.72 rc=0 open=3.811385833s  rss=105MiB
+bench-v5 txt load=29.02 rc=0 open=317.537625ms  rss=75MiB
+bench-v2 txtcol load=29.02 rc=0 open=3.796001708s  rss=104MiB
+bench-v5 txtcol load=29.02 rc=0 open=303.8965ms  rss=70MiB
+bench-v2 calc load=27.58 rc=0 open=10.784370333s  rss=107MiB
+bench-v5 calc load=25.41 rc=0 open=316.389666ms  rss=72MiB
+bench-v2 D load=25.41 rc=0 open=4.988028s  rss=116MiB
+bench-v5 D load=24.34 rc=0 open=336.683667ms  rss=69MiB
+bench-v2 txt load=24.34 rc=0 open=3.843767s  rss=105MiB
+bench-v5 txt load=23.27 rc=0 open=308.997917ms  rss=75MiB
+bench-v2 txtcol load=23.27 rc=0 open=3.839989s  rss=106MiB
+bench-v5 txtcol load=22.21 rc=0 open=355.787041ms  rss=69MiB
+bench-v2 calc load=22.21 rc=0 open=20.70415475s  rss=108MiB
+bench-v5 calc load=42.37 rc=0 open=817.905625ms  rss=71MiB
+bench-v2 D load=42.37 rc=0 open=7.805874s  rss=115MiB
+bench-v5 D load=64.55 rc=0 open=511.956833ms  rss=69MiB
+bench-v2 txt load=64.55 rc=0 open=5.861740042s  rss=108MiB
+bench-v5 txt load=79.96 rc=0 open=419.471458ms  rss=74MiB
+bench-v2 txtcol load=79.96 rc=0 open=7.045718833s  rss=106MiB
+bench-v5 txtcol load=94.06 rc=0 open=1.316625416s  rss=69MiB
+bench-v2 calc load=112.31 rc=0 open=20.064407792s  rss=109MiB
+bench-v5 calc load=187.93 rc=0 open=603.894416ms  rss=74MiB
+bench-v2 D load=187.93 rc=0 open=8.992810417s  rss=117MiB
+bench-v5 D load=227.13 rc=0 open=468.753875ms  rss=71MiB
+bench-v2 B load=227.13 rc=0 open=3.548936542s  rss=560MiB
+bench-v5 B load=251.06 rc=0 open=3.095290209s  rss=393MiB
+bench-v2 BX load=274.68 rc=0 open=5.737241875s  rss=611MiB
+bench-v5 BX load=295.28 rc=0 open=2.771175583s  rss=411MiB
+bench-v2 BM load=295.28 rc=0 open=5.479436625s  rss=659MiB
+bench-v5 BM load=335.78 rc=0 open=3.7177475s  rss=520MiB
+bench-v2 oracle load=335.78 rc=0 open=4.854541ms  rss=11MiB
+bench-v5 oracle load=335.78 rc=0 open=5.248416ms  rss=11MiB
+bench-v2 E load=335.78 rc=0 open=30.2419155s  rss=1229MiB
+bench-v5 E load=425.54 rc=0 open=10.014090708s  rss=824MiB
+same num
+same numcol
+same txt
+same txtcol
+same calc
+same D
+same big
+same ifstxt
+same unsettled
+same A
+same B
+same BX
+same BM
+same oracle
+same saved e
+same saved f

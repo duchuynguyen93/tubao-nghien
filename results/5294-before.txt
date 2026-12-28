@@ -1,0 +1,5 @@
+thread 'tests::issue_5294' (25683430) panicked at bench/src/main.rs:113:9:
+assertion `left == right` failed
+  left: Number(3.0)
+ right: Number(1.0)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

@@ -1,0 +1,13 @@
+Sort by top of stack, same collapsed (when >= 5):
+        _RNvXs0_NtNtCskrEYMFORChV_14gridcraft_calc6recalc9pass_hostNtB5_8PassHostNtNtB9_4eval4Host12range_values  (in nghien-bench)        549
+        _RINvMsd_NtNtNtCsknDr5v74dwp_5alloc11collections5btree8navigateINtNtB8_4node7NodeRefNtNtB11_6marker5ImmutmNtNtCsbYfM2sZygB3_15gridcraft_model4cell4CellNtB1l_14LeafOrInternalE30find_leaf_edges_spanning_rangemINtNtNtCsaHfKWZq67oM_4core3ops5range14RangeInclusivemEECskrEYMFORChV_14gridcraft_calc  (in nghien-bench)        173
+        _RNvMNtCsfSHSpZUxdF8_19gridcraft_functions8criteriaNtB2_9Criterion7matches  (in nghien-bench)        59
+        _RNvNtCs3kb5fiqsAma_14gridcraft_core5value15compare_numbers  (in nghien-bench)        19
+        _RINvMsd_NtNtNtCsknDr5v74dwp_5alloc11collections5btree8navigateINtNtB8_4node7NodeRefNtNtB11_6marker5ImmutmINtNtB8_3map8BTreeMapmNtNtCsbYfM2sZygB3_15gridcraft_model4cell4CellENtB1l_14LeafOrInternalE30find_leaf_edges_spanning_rangemINtNtNtCsaHfKWZq67oM_4core3ops5range14RangeInclusivemEECskrEYMFORChV_14gridcraft_calc  (in nghien-bench)        14
+        _RNvMs4_NtCsknDr5v74dwp_5alloc3vecINtB5_3VecNtNtCs3kb5fiqsAma_14gridcraft_core5value5ValueE11extend_withCskrEYMFORChV_14gridcraft_calc  (in nghien-bench)        14
+        _RNvNtNtCsfSHSpZUxdF8_19gridcraft_functions4math8criteria13criteria_mask  (in nghien-bench)        12
+        _RNvMsn_NtCsknDr5v74dwp_5alloc4syncINtB5_3ArcNtNtCs3kb5fiqsAma_14gridcraft_core5value5ArrayE9drop_slowBK_  (in nghien-bench)        6
+        _RNvNtNtCsfSHSpZUxdF8_19gridcraft_functions4math8criteria11ifs_numbers  (in nghien-bench)        5
+
+Binary Images:
+       0x102b78000 -        0x103c8becb +nghien-bench (0) <8FB249A8-2E3D-3E5C-B03B-C4ED3E2A02AD> /Users/*/nghien-bench
