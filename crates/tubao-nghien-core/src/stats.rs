@@ -73,6 +73,6 @@ pub fn compute(sheet: &Sheet, ranges: &[RangeRef], cancel: &AtomicBool) -> Optio
         return None;
     }
     let mut stats = tally.stats;
-    stats.average = (stats.numeric > 0).then(|| stats.sum / stats.numeric as f64);
+    stats.average = (stats.numeric > 0).then_some(stats.sum / stats.numeric as f64);
     Some(stats)
 }
